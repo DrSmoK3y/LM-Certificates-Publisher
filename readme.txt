@@ -40,6 +40,8 @@ Whether you need to issue course completion certificates, diplomas, achievement 
 4. Create custom fields first at **Certificates > Custom Fields**.
 5. Add your first certificate at **Certificates > Add Certificate**.
 6. Use shortcodes on any page to display the search form.
+7. if you dont know how to use it, read this article, https://lmwebdesigners.com/how-to-create-online-certificate-website-on-wordpress/
+8. if you are interested in PAID version you can visit https://lmwebdesigners.com/plugin/lm-certificates-publisher-students-certificates-results/
 
 == Frequently Asked Questions ==
 
