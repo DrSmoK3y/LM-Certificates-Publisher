@@ -1,0 +1,137 @@
+/* ========================================================================
+   Admin CSS For LM Certificate Publisher
+   ======================================================================== */
+
+.lmcp-admin-wrapper * { box-sizing: border-box; } .lmcp-admin-wrapper { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, sans-serif; } .lmcp-page-header { background: #fff; border: 1px solid #e0e0e0; border-radius: 4px; padding: 24px 28px; margin-bottom: 24px; display: flex; justify-content: space-between; align-items: center; } .lmcp-page-header h1 { font-size: 22px; font-weight: 600; margin: 0; color: #1d2327; letter-spacing: -0.2px; } .lmcp-page-header .lmcp-header-actions { display: flex; gap: 10px; } .lmcp-page-description { font-size: 14px; color: #646970; margin-top: 8px; line-height: 1.6; } .lmcp-card { background: #fff; border: 1px solid #e0e0e0; border-radius: 4px; margin-bottom: 24px; overflow: hidden; } .lmcp-card-header { padding: 20px 28px; border-bottom: 1px solid #f0f0f1; background: #fafafa; } .lmcp-card-header h2 { font-size: 16px; font-weight: 600; margin: 0; color: #1d2327; } .lmcp-card-body { padding: 28px; } .lmcp-card-body p.description { margin: 0 0 20px 0; font-size: 13px; color: #646970; line-height: 1.6; } .lmcp-button { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; font-size: 13px; font-weight: 500; line-height: 1; height: 36px; margin: 0; padding: 0 16px; cursor: pointer; border: 1px solid transparent; border-radius: 3px; white-space: nowrap; transition: all 0.15s ease; } .lmcp-button-primary { background: #2271b1; color: #fff; } .lmcp-button-primary:hover { background: #135e96; color: #fff; } .lmcp-button-secondary { background: #fff; border-color: #8c8f94; color: #3c434a; } .lmcp-button-secondary:hover { background: #f6f7f7; border-color: #646970; color: #1d2327; } .lmcp-button-link { color: #2271b1; text-decoration: underline; background: none; border: none; padding: 0; cursor: pointer; vertical-align: middle; } .lmcp-form-table { width: 100%; border-collapse: collapse; } .lmcp-form-table tr { border-bottom: 1px solid #f0f0f1; } .lmcp-form-table tr:last-child { border-bottom: none; } .lmcp-form-table th { width: 220px; padding: 18px 0; text-align: left; font-weight: 500; font-size: 13px; color: #1d2327; vertical-align: top; padding-top: 20px; } .lmcp-form-table td { padding: 18px 0 18px 24px; } .lmcp-form-table input[type="text"], .lmcp-form-table input[type="number"], .lmcp-form-table input[type="url"], .lmcp-form-table input[type="date"], .lmcp-form-table select, .lmcp-form-table textarea { width: 100%; max-width: 480px; padding: 0 12px; font-size: 13px; border: 1px solid #d0d0d0; border-radius: 3px; background: #fff; transition: border-color 0.15s ease; } .lmcp-form-table input[type="text"], .lmcp-form-table input[type="number"], .lmcp-form-table input[type="url"], .lmcp-form-table input[type="date"], .lmcp-form-table select { height: 38px; } .lmcp-form-table textarea { padding: 8px 12px; height: 120px; } .lmcp-form-table input:focus, .lmcp-form-table select:focus, .lmcp-form-table textarea:focus { border-color: #2271b1; outline: none; box-shadow: 0 0 0 1px #2271b1; } .lmcp-form-table select[multiple] { height: auto; min-height: 120px; padding: 8px; } .lmcp-form-table .description { display: block; margin-top: 8px; font-size: 12px; color: #646970; line-height: 1.5; } .lmcp-form-table code, .lmcp-copy-sllug { background: #f0f0f1; padding: 2px 6px; border-radius: 2px; font-size: 12px; color: #d63638; cursor: pointer; } .lmcp-copy-sllug:hover { background: #e0e0e0; } .lmcp-upload-group { display: flex; gap: 8px; align-items: center; } .lmcp-upload-group input[type="text"] { flex: 1; max-width: 400px; } .lmcp-upload-button { height: 38px; padding: 0 16px; font-size: 13px; font-weight: 500; background: #fff; border: 1px solid #2271b1; color: #2271b1; border-radius: 3px; cursor: pointer; transition: all 0.15s ease; } .lmcp-upload-button:hover { background: #f6f7f7; border-color: #135e96; color: #135e96; } .lmcp-form-actions { margin-top: 24px; padding-top: 20px; border-top: 1px solid #f0f0f1; display: flex; gap: 10px; align-items: center; } .lmcp-data-table { width: 100%; border-collapse: collapse; background: #fff; } .lmcp-data-table thead { background: #fafafa; } .lmcp-data-table th { padding: 14px 16px; text-align: left; font-size: 12px; font-weight: 600; color: #50575e; text-transform: uppercase; letter-spacing: 0.3px; border-bottom: 2px solid #e0e0e0; } .lmcp-data-table td { padding: 14px 16px; font-size: 13px; color: #2c3338; border-bottom: 1px solid #f0f0f1; } .lmcp-data-table tbody tr:hover { background: #f9f9f9; } .lmcp-data-table tbody tr:last-child td { border-bottom: none; } .lmcp-table-actions { display: flex; gap: 12px; align-items: center; } .lmcp-table-actions a, .lmcp-table-actions button { font-size: 13px; color: #2271b1; text-decoration: none; background: none; border: none; padding: 0; cursor: pointer; transition: color 0.15s ease; } .lmcp-table-actions a:hover, .lmcp-table-actions button:hover { color: #135e96; } .lmcp-table-actions .lmcp-delete { color: #d63638; } .lmcp-table-actions .lmcp-delete:hover { color: #b32d2e; } .lmcp-empty-state { text-align: center; padding: 60px 20px; } .lmcp-empty-state-icon { font-size: 48px; color: #dcdcde; margin-bottom: 16px; } .lmcp-empty-state h3 { font-size: 16px; font-weight: 500; color: #50575e; margin: 0 0 8px 0; } .lmcp-empty-state p { font-size: 13px; color: #787c82; margin: 0 0 20px 0; } .lmcp-notice { padding: 14px 18px; border-radius: 3px; margin-bottom: 20px; font-size: 13px; line-height: 1.6; border-left: 4px solid; } .lmcp-notice.success { background: #edfaef; border-color: #00a32a; color: #007018; } .lmcp-notice.error { background: #fcf0f1; border-color: #d63638; color: #b32d2e; } .lmcp-notice.warning { background: #fcf9e8; border-color: #dba617; color: #996800; } .lmcp-notice.info { background: #f0f6fc; border-color: #2271b1; color: #135e96; } .lmcp-copy-notice { position: fixed; top: 50px; left: 50%; transform: translateX(-50%); background: #32373c; color: #fff; padding: 8px 16px; border-radius: 3px; z-index: 9999; font-size: 13px; } .lmcp-status-publish { font-weight: bold; color: #007018; } .lmcp-status-draft { color: #3c434a; font-style: italic; } .lmcp-form-table .lmcp-toggle-switch { position: relative; display: inline-block; width: 50px; height: 26px; } .lmcp-form-table .lmcp-toggle-switch input { opacity: 0; width: 0; height: 0; } .lmcp-toggle-slider { position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #ccc; transition: .4s; border-radius: 26px; } .lmcp-toggle-slider:before { position: absolute; content: ""; height: 20px; width: 20px; left: 3px; bottom: 3px; background-color: white; transition: .4s; border-radius: 50%; } input:checked + .lmcp-toggle-slider { background-color: #2271b1; } input:focus + .lmcp-toggle-slider { box-shadow: 0 0 1px #2271b1; } input:checked + .lmcp-toggle-slider:before { transform: translateX(24px); } @media screen and (max-width: 782px) { .lmcp-admin-wrapper { margin: 20px 10px; } .lmcp-page-header { flex-direction: column; align-items: flex-start; gap: 16px; } .lmcp-form-table th, .lmcp-form-table td { display: block; width: 100%; padding: 12px 0; } .lmcp-form-table td { padding-left: 0; } .lmcp-form-table input[type="text"], .lmcp-form-table input[type="number"], .lmcp-form-table input[type="url"], .lmcp-form-table input[type="date"], .lmcp-form-table select { max-width: 100%; } } .lmcp-main-settings-actions {
+    margin-top: -30px;
+    margin-bottom: 30px;
+} .all-certificate{
+	padding: 20px;
+}
+
+/* ========================================================================
+   Sortable Field Styles
+   ======================================================================== */
+.lmcp-sort-handle { cursor: move !important; color: #a0a5aa; font-weight: normal; font-size: 18px; text-align: center; vertical-align: middle; }
+.lmcp-sortable-placeholder { height: 50px; background-color: #f0f6fc; border: 1px dashed #78a9d4; visibility: visible !important; }
+.lmcp-sortable-placeholder td { padding: 0; }
+
+/* ========================================================================
+   List Table Views & Filters
+   ======================================================================== */
+.lmcp-admin-wrapper .subsubsub {
+    margin: 0 0 12px;
+    padding: 0;
+}
+.lmcp-admin-wrapper .subsubsub a {
+    line-height: 2;
+    padding: .2em;
+}
+.lmcp-admin-wrapper .subsubsub a.current {
+    font-weight: 600;
+    border: none;
+}
+.lmcp-admin-wrapper .alignleft.actions select {
+    margin-right: 6px;
+    max-width: 160px;
+}
+
+
+
+.lmcp-copy-shortcode{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    margin-top: 8px;
+    background: #f4f7fb;
+    border: 1px solid #d7e2f0;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    font-family: monospace;
+    transition: all 0.2s ease;
+    user-select: all;
+}
+
+.lmcp-copy-shortcode:hover{
+    background: #eaf2ff;
+    border-color: #2271b1;
+    color: #2271b1;
+}
+
+.lmcp-copy-shortcode.copied{
+    background: #e7f7ed;
+    border-color: #46b450;
+    color: #1e7e34;
+}
+
+/* =======================================================================
+   Shortcode Box & Info Box (Missing Styles)
+   ======================================================================== */
+.lmcp-shortcode-box ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.lmcp-shortcode-box ul li {
+    margin-bottom: 16px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #f0f0f1;
+}
+.lmcp-shortcode-box ul li:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+.lmcp-shortcode-box ul li strong {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 13px;
+    color: #1d2327;
+}
+.lmcp-info-box {
+    background: #f0f6fc;
+    border-left: 4px solid #2271b1;
+    padding: 14px 18px;
+    border-radius: 3px;
+    margin: 12px 0;
+}
+.lmcp-info-box p {
+    margin: 0;
+    font-size: 13px;
+    color: #135e96;
+}
+.lmcp-info-box a {
+    color: #2271b1;
+    text-decoration: underline;
+    font-weight: 500;
+}
+.lmcp-info-box a:hover {
+    color: #135e96;
+}
+
+
+/* ========================================================================
+   Pro Feature Cards (moved from inline styles)
+   ======================================================================== */
+.lmcp-card.lmcp-pro-card {
+    border-left: 4px solid #2271b1;
+}
+.lmcp-card.lmcp-pro-card .lmcp-card-body {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.lmcp-card.lmcp-pro-card-mt {
+    margin-top: 24px;
+}
+.lmcp-pro-card h3 {
+    margin: 0 0 6px 0;
+    font-size: 15px;
+}
+.lmcp-pro-card p {
+    margin: 0;
+    font-size: 13px;
+    color: #646970;
+}
