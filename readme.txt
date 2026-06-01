@@ -94,12 +94,6 @@ You can reach out through the plugin support forum or contact us directly via ou
 == Changelog ==
 
 = 1.0.0 =
-* Plugin name updated to LM Certificate Publisher.
-* Menu position adjusted to a lower value for better WordPress integration.
-* Added "Upgrade to Pro" action link on plugins page.
-* Security hardening with nonce and capability checks on all admin actions.
-
-= 1.0.0 =
 * Initial release.
 * Custom Certificate Post Type.
 * Categories and Tags support.
